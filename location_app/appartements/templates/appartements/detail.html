@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>{{appartement.titre}}</h1>
+    <p>{{appartement.description}}</p>
+    <p> Adresse : {{appartement.adresse}}</p>
+    <p> Loyer : {{appartement.loyer_mensuel}}£</p>
+    <p> Disponibilité : {{appartement.disponible}}</p>
+    <a href="{% url 'reserver_appartement' 
+    appartement.id %}">Réserver</a>
+</body>
+
+</html>
